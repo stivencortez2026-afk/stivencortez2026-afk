@@ -32,7 +32,7 @@
       alt="Gruply"
     />
   </a>
-  <a href="https://github.com/stivencortez2026-afik">
+  <a href="https://github.com/stivencortez2026-afk">
     <img
       src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"
       alt="GitHub"
@@ -59,8 +59,8 @@ Transformo ideias em aplicações funcionais, interfaces intuitivas e soluções
       <p>Usuários em plataformas digitais acompanhadas.</p>
     </td>
     <td width="33%" align="center">
-      <h3>45 Dias°</h3>
-      <p>Da estratégia e do design ao desenvolvimento.</p>
+      <h3>45 dias</h3>
+      <p>Do planejamento ao lançamento do produto.</p>
     </td>
   </tr>
 </table>
@@ -200,16 +200,16 @@ Transformo ideias em aplicações funcionais, interfaces intuitivas e soluções
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/stivencortez2026-afik/stivencortez2026-afik/output/github-contribution-grid-snake-dark.svg"
+      srcset="https://raw.githubusercontent.com/stivencortez2026-afk/stivencortez2026-afk/output/github-contribution-grid-snake-dark.svg"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/stivencortez2026-afik/stivencortez2026-afik/output/github-contribution-grid-snake.svg"
+      srcset="https://raw.githubusercontent.com/stivencortez2026-afk/stivencortez2026-afk/output/github-contribution-grid-snake.svg"
     />
     <img
       width="100%"
       alt="Animação da cobrinha comendo minhas contribuições no GitHub"
-      src="https://raw.githubusercontent.com/stivencortez2026-afik/stivencortez2026-afik/output/github-contribution-grid-snake-dark.svg"
+      src="https://raw.githubusercontent.com/stivencortez2026-afk/stivencortez2026-afk/output/github-contribution-grid-snake-dark.svg"
     />
   </picture>
 </p>
