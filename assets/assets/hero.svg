@@ -1,0 +1,7 @@
+stivencortez2026-afk/
+├── assets/
+│   └── hero.svg
+├── .github/
+│   └── workflows/
+│       └── snake.yml
+└── README.md
